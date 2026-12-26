@@ -15,7 +15,8 @@ dependencies = [
   "networkx>=3.2",
   "scikit-learn>=1.4",
   "matplotlib>=3.8",
-  "torch>=2.3",
+  # PyG 2.8.1 still imports torch.jit.script, absent in torch 2.16.
+  "torch>=2.5,<2.12",
   "torch-geometric>=2.5",
 ]
 
