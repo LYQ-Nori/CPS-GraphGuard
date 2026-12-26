@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use CPS-GraphGuard in your research."
+title: "CPS-GraphGuard: Graph-Based Anomaly Detection for Cyber-Physical Systems"
+type: software
+authors:
+  - name: "LYQ-Nori"
+    website: "https://github.com/LYQ-Nori"
+version: "0.1.0"
+repository-code: "https://github.com/LYQ-Nori/CPS-GraphGuard"
+license: MIT
